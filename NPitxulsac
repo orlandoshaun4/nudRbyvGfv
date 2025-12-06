@@ -1,0 +1,15 @@
+import random
+
+numbers = [random.randint(1, 100) for _ in range(20)]
+
+even_numbers = [num for num in numbers if num % 2 == 0]
+odd_numbers = [num for num in numbers if num % 2 != 0]
+
+total_even = sum(even_numbers)
+average_odd = sum(odd_numbers) / len(odd_numbers)
+
+print("List of numbers:", numbers)
+print("List of even numbers:", even_numbers)
+print("List of odd numbers:", odd_numbers)
+print("Total of even numbers:", total_even)
+print("Average of odd numbers:", average_odd)
